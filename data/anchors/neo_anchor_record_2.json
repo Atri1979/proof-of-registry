@@ -1,0 +1,14 @@
+{
+  "network": "Neo N3 TestNet",
+  "registry": "AI Model and Research Proof Registry",
+  "record_id": 2,
+  "project_id": 1,
+  "artifact_name": "demo_ai_model",
+  "version": 2,
+  "kind": "MODEL",
+  "sha256": "02ce2fea356a1789ea4542314929bfe5bd6ebe204a919e101a373650e93f848a",
+  "file_size_bytes": 59,
+  "created_at": "2026-06-14T10:21:08",
+  "neo_txid": "",
+  "status": "prepared_not_submitted"
+}

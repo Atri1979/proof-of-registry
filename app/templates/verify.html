@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Verify Proof</title>
+    <style>
+        body { font-family: Arial; margin: 40px; background: #f7f7f7; }
+        .box { background: white; padding: 25px; border-radius: 12px; margin-bottom: 25px; }
+        input { width: 100%; padding: 10px; margin: 8px 0; }
+        button { padding: 12px 20px; cursor: pointer; }
+        code { word-break: break-all; }
+        .ok { color: green; font-weight: bold; }
+        .bad { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Verify Proof</h1>
+    <p><a href="/">back</a></p>
+
+    {% if record %}
+    <div class="box">
+        <h2>{{ record.name }}</h2>
+        <p>Kind: {{ record.kind }}</p>
+        <p>Original SHA-256:</p>
+        <code>{{ record.sha256 }}</code>
+        <p>Created: {{ record.created_at }}</p>
+        <p>{{ record.description }}</p>
+    </div>
+
+    <div class="box">
+        <h2>Upload file to verify</h2>
+        <form action="/verify/{{ record.id }}" method="post" enctype="multipart/form-data">
+            <input type="file" name="file" required>
+            <button type="submit">Verify</button>
+        </form>
+    </div>
+
+    {% if digest %}
+    <div class="box">
+        <h2>Verification result</h2>
+        <p>Uploaded SHA-256:</p>
+        <code>{{ digest }}</code>
+
+        {% if ok %}
+        <p class="ok">MATCH: this file is identical to the registered proof.</p>
+        {% else %}
+        <p class="bad">NO MATCH: this file is different.</p>
+        {% endif %}
+    </div>
+    {% endif %}
+
+    {% else %}
+    <p>Record not found.</p>
+    {% endif %}
+</body>
+</html>

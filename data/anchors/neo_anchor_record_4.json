@@ -1,0 +1,14 @@
+{
+  "network": "Neo N3 TestNet",
+  "registry": "AI Model and Research Proof Registry",
+  "record_id": 4,
+  "project_id": 1,
+  "artifact_name": "demo_infinite_jet",
+  "version": 1,
+  "kind": "JET",
+  "sha256": "c95540b716c576f8bb28bd0106c3196ff00192ea9128b78bca1cb7ffc6bb0fbb",
+  "file_size_bytes": 83,
+  "created_at": "2026-06-14T10:21:08",
+  "neo_txid": "",
+  "status": "prepared_not_submitted"
+}
