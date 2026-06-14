@@ -1,18 +1,20 @@
 
-
-
 # Proof Registry
 
-Commercial MVP: AI/Research proof registry for models, datasets, jets and computation results.
+AI Model and Research Proof Registry.
 
-Core value:
-- prove file integrity
-- prove timestamped existence
-- track versions of AI models and scientific results
-- prepare later Neo N3 blockchain anchoring
+A lightweight Python FastAPI application for registering cryptographic SHA-256 proofs of AI models, datasets, scientific computation results and mathematical jet artifacts.
 
-Objects:
-- MODEL
-- DATASET
-- JET
-- RESULT
+Features:
+- client and project dashboard
+- artifact versioning
+- SHA-256 proof registration
+- metrics tracking
+- status workflow
+- tag dashboard
+- CSV audit export
+- HTML and JSON proof certificates
+- local Neo N3 anchoring preparation
+- demo data and research article PDF
+
+Repository owner: Atri1979
